@@ -1,0 +1,14 @@
+{
+  "name": "sandarbh-qa",
+  "description": "Shared Claude Code plugins for QA automation teams",
+  "owner": {
+    "name": "Sandarbh Maheshwari"
+  },
+  "plugins": [
+    {
+      "name": "qa-agents",
+      "source": "./plugins/qa-agents",
+      "description": "Jira story to Playwright/Cucumber tests, plus self-healing (fix-failure) and auto-PR (pr-agent) agents"
+    }
+  ]
+}

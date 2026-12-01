@@ -1,0 +1,5 @@
+{
+  "name": "qa-agents",
+  "version": "1.0.0",
+  "description": "QA agents: jira-agent, playwright-test, fix-failure, pr-agent for core-ui based Cucumber + Playwright (Java) suites"
+}
