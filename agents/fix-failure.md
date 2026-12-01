@@ -28,6 +28,7 @@ If `target/rerun.txt` is missing or empty, write "No failures to fix." to `targe
 5. For `PRODUCT_BUG`, `TEST_DATA`, `ENVIRONMENT`: change nothing; record evidence (expected vs actual, URL, what you saw in the snapshot).
 
 ## Hard rules
+- Run one simple command per Bash call: no `;`, `&&`, `|`, `$VAR` or `$(...)` - those are blocked in Jenkins. Use the Read/Write tools for files (e.g. to copy rerun.txt).
 - **Never** edit `.feature` files' Then/expected values, delete or `@ignore`/`@skip` scenarios, weaken or remove assertions, catch-and-ignore exceptions, or raise timeouts above 30 s to make a test pass.
 - Never modify `core-ui`, `pom.xml`, `Jenkinsfile`, `.github/`, or `stories/`.
 - No `Thread.sleep`, `waitForTimeout`, or XPath. Follow the same locator priority as the playwright-test agent.
